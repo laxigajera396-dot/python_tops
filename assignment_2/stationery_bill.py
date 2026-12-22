@@ -1,8 +1,5 @@
 
-"""
-Name: Laxi Gajera
-Date: 22-12-2026
-"""
+# 1. <p>Create 'stationery_bill.py' for a fictional stationery shop whose name you invent. Start with a multiline comment holding your name and today's date, then define snake_case variables notebook_qty = 5, notebook_rate = 62, pen_box_qty = 2, pen_box_rate = 148, file_qty = 1 and file_rate = 165. Print each item's amount with a one-line comment above each print. Run it from the terminal; the amounts must be 310, 296 and 165.</p>
 
 # Shop name
 shop_name = "Smart Stationery Shop"
@@ -31,7 +28,7 @@ print("File Amount:", file_qty * file_rate)
 
 print("-------------------------------------------------------------")
 
-
+# 2.<p>Extend 'stationery_bill.py' with variables subtotal, discount_rate = 0.05, discount_amount, gst_rate = 0.05 (charged on the discounted amount) and final_bill, and print each. Then re-assign notebook_rate to 64 and print final_bill again (about 769.07 before, about 779.05 after). Re-assign bill_status from 0 to 'PAID' to see dynamic typing. Constraint: Do not use type(), casting or f-strings yet.</p>
 
 # Calculate subtotal
 subtotal = (notebook_qty * notebook_rate) + (pen_box_qty * pen_box_rate) + (file_qty * file_rate)
